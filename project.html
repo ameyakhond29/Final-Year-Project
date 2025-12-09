@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5c1bdf9f971ee1ce47bce8201c0daa85 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5c1bdf9f971ee1ce47bce8201c0daa85" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5c1bdf9f971ee1ce47bce8201c0daa85 = L.map(
+                "map_5c1bdf9f971ee1ce47bce8201c0daa85",
+                {
+                    center: [19.076, 72.8777],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_64e0f5642d7bc342edeb1981e4811a8a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_64e0f5642d7bc342edeb1981e4811a8a.addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+            var circle_marker_1331d009f30ef57250f28b0448319747 = L.circleMarker(
+                [19.076, 72.8777],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_5f26faddfe24f0ea98175cef700b0102 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e26e8219e0ca6a5599349add36da1792 = $(`<div id="html_e26e8219e0ca6a5599349add36da1792" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> theft <br>     <b>Cluster:</b> 2 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Abrar Bashir Ahmad Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_5f26faddfe24f0ea98175cef700b0102.setContent(html_e26e8219e0ca6a5599349add36da1792);
+            
+        
+
+        circle_marker_1331d009f30ef57250f28b0448319747.bindPopup(popup_5f26faddfe24f0ea98175cef700b0102)
+        ;
+
+        
+    
+    
+            var circle_marker_f5d3b62ef71a8bc3e329e548d635b24e = L.circleMarker(
+                [19.1071, 72.8301],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_a817d3eb2750cbbb4af5f27fe86cd80b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_465936198f8bf6ebb647bb56fd4d0333 = $(`<div id="html_465936198f8bf6ebb647bb56fd4d0333" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> assault <br>     <b>Cluster:</b> 1 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Ajay Vikas Lande" width="150px" height="150px" />     </div>`)[0];
+                popup_a817d3eb2750cbbb4af5f27fe86cd80b.setContent(html_465936198f8bf6ebb647bb56fd4d0333);
+            
+        
+
+        circle_marker_f5d3b62ef71a8bc3e329e548d635b24e.bindPopup(popup_a817d3eb2750cbbb4af5f27fe86cd80b)
+        ;
+
+        
+    
+    
+            var circle_marker_b2751bbbd747822c33a07de6e36f702b = L.circleMarker(
+                [19.2204, 72.8331],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_07540e3f5a8684f66731cc1e39d57f84 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_acf6fd54392b2d2458844c86b4784a7a = $(`<div id="html_acf6fd54392b2d2458844c86b4784a7a" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> theft <br>     <b>Cluster:</b> 1 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Abrar Bashir Ahmad Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_07540e3f5a8684f66731cc1e39d57f84.setContent(html_acf6fd54392b2d2458844c86b4784a7a);
+            
+        
+
+        circle_marker_b2751bbbd747822c33a07de6e36f702b.bindPopup(popup_07540e3f5a8684f66731cc1e39d57f84)
+        ;
+
+        
+    
+    
+            var circle_marker_da7f55c89342ddbe5d4828433fb84a4c = L.circleMarker(
+                [19.1637, 72.9063],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_bd30bcbdec1ba7b1cb311b03d52f422f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3f15a87459e15cd71d3635316c76f9e7 = $(`<div id="html_3f15a87459e15cd71d3635316c76f9e7" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> burglary <br>     <b>Cluster:</b> 0 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Akhil Sharif Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_bd30bcbdec1ba7b1cb311b03d52f422f.setContent(html_3f15a87459e15cd71d3635316c76f9e7);
+            
+        
+
+        circle_marker_da7f55c89342ddbe5d4828433fb84a4c.bindPopup(popup_bd30bcbdec1ba7b1cb311b03d52f422f)
+        ;
+
+        
+    
+    
+            var circle_marker_46220de526de3efa5d222f42efcf5caa = L.circleMarker(
+                [19.0487, 72.9185],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_a1a329deb4aaf8971a1e84d94b99c3fb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bc4a4ee780a1c91310a5270a9e9cb56c = $(`<div id="html_bc4a4ee780a1c91310a5270a9e9cb56c" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> assault <br>     <b>Cluster:</b> 2 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Ajay Vikas Lande" width="150px" height="150px" />     </div>`)[0];
+                popup_a1a329deb4aaf8971a1e84d94b99c3fb.setContent(html_bc4a4ee780a1c91310a5270a9e9cb56c);
+            
+        
+
+        circle_marker_46220de526de3efa5d222f42efcf5caa.bindPopup(popup_a1a329deb4aaf8971a1e84d94b99c3fb)
+        ;
+
+        
+    
+    
+            var circle_marker_d455ba8e8f8bed7b593eff7751eb47c7 = L.circleMarker(
+                [19.2183, 72.8971],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_98da3d15740ac05adb2c934200946846 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1f3992d0ac45d253f5af45ec5fd2f918 = $(`<div id="html_1f3992d0ac45d253f5af45ec5fd2f918" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> theft <br>     <b>Cluster:</b> 0 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Abrar Bashir Ahmad Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_98da3d15740ac05adb2c934200946846.setContent(html_1f3992d0ac45d253f5af45ec5fd2f918);
+            
+        
+
+        circle_marker_d455ba8e8f8bed7b593eff7751eb47c7.bindPopup(popup_98da3d15740ac05adb2c934200946846)
+        ;
+
+        
+    
+    
+            var circle_marker_4d179d4d30419f2ba24bf31149b594e4 = L.circleMarker(
+                [19.2513, 72.8348],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_783713bd556b48dd6514208cb65640c4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_89b56221e3176ead26818ae4ca976f9a = $(`<div id="html_89b56221e3176ead26818ae4ca976f9a" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> burglary <br>     <b>Cluster:</b> 1 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Akhil Sharif Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_783713bd556b48dd6514208cb65640c4.setContent(html_89b56221e3176ead26818ae4ca976f9a);
+            
+        
+
+        circle_marker_4d179d4d30419f2ba24bf31149b594e4.bindPopup(popup_783713bd556b48dd6514208cb65640c4)
+        ;
+
+        
+    
+    
+            var circle_marker_ba22ce006b27669f527e73804f4aa11a = L.circleMarker(
+                [19.2333, 72.8447],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_e8bb3076cfd398fb8397e82a91bd95d7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1c7cfc4f8dab807cdf411cb6b43d8bbc = $(`<div id="html_1c7cfc4f8dab807cdf411cb6b43d8bbc" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> theft <br>     <b>Cluster:</b> 1 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Abrar Bashir Ahmad Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_e8bb3076cfd398fb8397e82a91bd95d7.setContent(html_1c7cfc4f8dab807cdf411cb6b43d8bbc);
+            
+        
+
+        circle_marker_ba22ce006b27669f527e73804f4aa11a.bindPopup(popup_e8bb3076cfd398fb8397e82a91bd95d7)
+        ;
+
+        
+    
+    
+            var circle_marker_bec0d8b7d740e1ee3696dedb299b06b5 = L.circleMarker(
+                [19.0769, 72.876],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_6896d9634786901234d9df5fca39e575 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b341785872dd5b21bee5e6b01b9aefbc = $(`<div id="html_b341785872dd5b21bee5e6b01b9aefbc" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> assault <br>     <b>Cluster:</b> 2 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Ajay Vikas Lande" width="150px" height="150px" />     </div>`)[0];
+                popup_6896d9634786901234d9df5fca39e575.setContent(html_b341785872dd5b21bee5e6b01b9aefbc);
+            
+        
+
+        circle_marker_bec0d8b7d740e1ee3696dedb299b06b5.bindPopup(popup_6896d9634786901234d9df5fca39e575)
+        ;
+
+        
+    
+    
+            var circle_marker_427ef4e18442047904668f5449ffd4f2 = L.circleMarker(
+                [19.1483, 72.8489],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_5c1bdf9f971ee1ce47bce8201c0daa85);
+        
+    
+        var popup_d82501c698424ec7ae1cf87dd6a0cda6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e4076a2fd4fd1ab1ca452d917addbcd4 = $(`<div id="html_e4076a2fd4fd1ab1ca452d917addbcd4" style="width: 100.0%; height: 100.0%;">     <b>Crime Type:</b> theft <br>     <b>Cluster:</b> 1 <br>     <img src="/Users/ameyakhond/Desktop/project/CriminalImages-main/Abrar Bashir Ahmad Khan" width="150px" height="150px" />     </div>`)[0];
+                popup_d82501c698424ec7ae1cf87dd6a0cda6.setContent(html_e4076a2fd4fd1ab1ca452d917addbcd4);
+            
+        
+
+        circle_marker_427ef4e18442047904668f5449ffd4f2.bindPopup(popup_d82501c698424ec7ae1cf87dd6a0cda6)
+        ;
+
+        
+    
+</script>
+</html>

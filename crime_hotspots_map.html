@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d14b53d524c950b7227e581e159e18f5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d14b53d524c950b7227e581e159e18f5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d14b53d524c950b7227e581e159e18f5 = L.map(
+                "map_d14b53d524c950b7227e581e159e18f5",
+                {
+                    center: [19.076, 72.8777],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_65ffcf7dc01d7260f6db66c78184ddd8 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_65ffcf7dc01d7260f6db66c78184ddd8.addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+            var circle_marker_7ed4a9c48f559c76cf5e16063ed46b03 = L.circleMarker(
+                [7.883661183915697, 76.33092704006786],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_f2ee5f9c09062a410050f3242eeb7af1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ba9bbed788618f39930073bb6e26266 = $(`<div id="html_9ba9bbed788618f39930073bb6e26266" style="width: 100.0%; height: 100.0%;">Crime: theft, Cluster: 2</div>`)[0];
+                popup_f2ee5f9c09062a410050f3242eeb7af1.setContent(html_9ba9bbed788618f39930073bb6e26266);
+            
+        
+
+        circle_marker_7ed4a9c48f559c76cf5e16063ed46b03.bindPopup(popup_f2ee5f9c09062a410050f3242eeb7af1)
+        ;
+
+        
+    
+    
+            var circle_marker_d91057f1e5fb098bf286009a99a9aa6d = L.circleMarker(
+                [12.293331301010046, 61.023811638704636],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_b749dd6470897516244b07c6b71b9738 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e04a17e5db9cdcf112aeb0cf7f099ee = $(`<div id="html_5e04a17e5db9cdcf112aeb0cf7f099ee" style="width: 100.0%; height: 100.0%;">Crime: assault, Cluster: 1</div>`)[0];
+                popup_b749dd6470897516244b07c6b71b9738.setContent(html_5e04a17e5db9cdcf112aeb0cf7f099ee);
+            
+        
+
+        circle_marker_d91057f1e5fb098bf286009a99a9aa6d.bindPopup(popup_b749dd6470897516244b07c6b71b9738)
+        ;
+
+        
+    
+    
+            var circle_marker_c88541979d59e6e98d6305d3575663cf = L.circleMarker(
+                [28.358142370682824, 61.988545802656084],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_20e81d739c70eb26e744cc44e50e37e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a132086536b1baa2c69477a8586bc09 = $(`<div id="html_8a132086536b1baa2c69477a8586bc09" style="width: 100.0%; height: 100.0%;">Crime: burglary, Cluster: 1</div>`)[0];
+                popup_20e81d739c70eb26e744cc44e50e37e9.setContent(html_8a132086536b1baa2c69477a8586bc09);
+            
+        
+
+        circle_marker_c88541979d59e6e98d6305d3575663cf.bindPopup(popup_20e81d739c70eb26e744cc44e50e37e9)
+        ;
+
+        
+    
+    
+            var circle_marker_96c973f46526267da03bac10afddabf6 = L.circleMarker(
+                [20.31864733405023, 85.52805940307042],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_5ae7ba4df088908bf29089e4bfc2fdb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0b4ac3aa600060aaa9d71796d80962d = $(`<div id="html_c0b4ac3aa600060aaa9d71796d80962d" style="width: 100.0%; height: 100.0%;">Crime: theft, Cluster: 0</div>`)[0];
+                popup_5ae7ba4df088908bf29089e4bfc2fdb4.setContent(html_c0b4ac3aa600060aaa9d71796d80962d);
+            
+        
+
+        circle_marker_96c973f46526267da03bac10afddabf6.bindPopup(popup_5ae7ba4df088908bf29089e4bfc2fdb4)
+        ;
+
+        
+    
+    
+            var circle_marker_57d76d06cfb7545a91227447698d6136 = L.circleMarker(
+                [4.012793203314965, 89.45131166980384],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_77e2abdcd6ae25f6d0077983b26e2345 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c231833bd60d78b92fc5f52790f3031c = $(`<div id="html_c231833bd60d78b92fc5f52790f3031c" style="width: 100.0%; height: 100.0%;">Crime: assault, Cluster: 2</div>`)[0];
+                popup_77e2abdcd6ae25f6d0077983b26e2345.setContent(html_c231833bd60d78b92fc5f52790f3031c);
+            
+        
+
+        circle_marker_57d76d06cfb7545a91227447698d6136.bindPopup(popup_77e2abdcd6ae25f6d0077983b26e2345)
+        ;
+
+        
+    
+    
+            var circle_marker_7fc777551a03380166d290a167bce510 = L.circleMarker(
+                [28.06038329525169, 82.56954130028384],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_846c3c0264d63b155a7e6da37306b021 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8f6ad8bc1feeb3c721b27a5ff18d55c = $(`<div id="html_b8f6ad8bc1feeb3c721b27a5ff18d55c" style="width: 100.0%; height: 100.0%;">Crime: burglary, Cluster: 0</div>`)[0];
+                popup_846c3c0264d63b155a7e6da37306b021.setContent(html_b8f6ad8bc1feeb3c721b27a5ff18d55c);
+            
+        
+
+        circle_marker_7fc777551a03380166d290a167bce510.bindPopup(popup_846c3c0264d63b155a7e6da37306b021)
+        ;
+
+        
+    
+    
+            var circle_marker_d891e2a9e950731c280eaf0dd3db31db = L.circleMarker(
+                [32.73945448059335, 62.53522849556175],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_627d3e4cf6f1f0e825377d376b2de2bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2051e51b6ce164e6624b4505303be530 = $(`<div id="html_2051e51b6ce164e6624b4505303be530" style="width: 100.0%; height: 100.0%;">Crime: theft, Cluster: 1</div>`)[0];
+                popup_627d3e4cf6f1f0e825377d376b2de2bd.setContent(html_2051e51b6ce164e6624b4505303be530);
+            
+        
+
+        circle_marker_d891e2a9e950731c280eaf0dd3db31db.bindPopup(popup_627d3e4cf6f1f0e825377d376b2de2bd)
+        ;
+
+        
+    
+    
+            var circle_marker_0f3aee4e2c51da1ffdbf661c4e51da43 = L.circleMarker(
+                [30.187233834043354, 65.71885123660198],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_9376854ae76d87c926a7bc38f9fa4004 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_063ed845fcc9e423259a45e0f6fe3571 = $(`<div id="html_063ed845fcc9e423259a45e0f6fe3571" style="width: 100.0%; height: 100.0%;">Crime: assault, Cluster: 1</div>`)[0];
+                popup_9376854ae76d87c926a7bc38f9fa4004.setContent(html_063ed845fcc9e423259a45e0f6fe3571);
+            
+        
+
+        circle_marker_0f3aee4e2c51da1ffdbf661c4e51da43.bindPopup(popup_9376854ae76d87c926a7bc38f9fa4004)
+        ;
+
+        
+    
+    
+            var circle_marker_eb9fc621e15864ca0749852d24da988b = L.circleMarker(
+                [8.011272216242894, 75.78424434716219],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_7419caf6665f0dd7df2e75135d0a98ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_93306967c97cf841c2e099b788294b79 = $(`<div id="html_93306967c97cf841c2e099b788294b79" style="width: 100.0%; height: 100.0%;">Crime: burglary, Cluster: 2</div>`)[0];
+                popup_7419caf6665f0dd7df2e75135d0a98ea.setContent(html_93306967c97cf841c2e099b788294b79);
+            
+        
+
+        circle_marker_eb9fc621e15864ca0749852d24da988b.bindPopup(popup_7419caf6665f0dd7df2e75135d0a98ea)
+        ;
+
+        
+    
+    
+            var circle_marker_283c65bc53dacd9f6caae55a41aa4a31 = L.circleMarker(
+                [18.13508078089092, 67.06947906613308],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_d14b53d524c950b7227e581e159e18f5);
+        
+    
+        var popup_3beb242ee345521b3cf3d2f1683d2484 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9422302af79506b9283808e67389492 = $(`<div id="html_a9422302af79506b9283808e67389492" style="width: 100.0%; height: 100.0%;">Crime: theft, Cluster: 1</div>`)[0];
+                popup_3beb242ee345521b3cf3d2f1683d2484.setContent(html_a9422302af79506b9283808e67389492);
+            
+        
+
+        circle_marker_283c65bc53dacd9f6caae55a41aa4a31.bindPopup(popup_3beb242ee345521b3cf3d2f1683d2484)
+        ;
+
+        
+    
+</script>
+</html>
